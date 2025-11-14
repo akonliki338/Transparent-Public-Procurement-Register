@@ -13,6 +13,10 @@ epoch = 3.1
 path = 'contracts/reputation-system.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.bid-deposit]
+path = 'contracts/bid-deposit.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
